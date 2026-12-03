@@ -24,7 +24,6 @@ window.addEventListener('DOMContentLoaded', () => {
 
     applyPosition();
 
-    // Two-Finger Trackpad Panning
     canvas.addEventListener('wheel', (e) => {
         e.preventDefault();
         offsetX += e.deltaX;
@@ -64,7 +63,6 @@ window.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    // --- Carousel Controller ---
     const track = document.getElementById('carouselTrack');
     const prevArrow = document.querySelector('.arrow-left');
     const nextArrow = document.querySelector('.arrow-right');
